@@ -1,5 +1,9 @@
 Welcome to the fullstack-dev wiki!
 
-#Viikko 0:
+# Viikko 0:
 
+### 0.3
 ![0.3](https://www.websequencediagrams.com/cgi-bin/cdraw?lz=dGl0bGUgQXV0aGVudGljYXRpb24gU2VxdWVuY2UKCktheXR0YWphLT5TZWxhaW46IEvDpHl0dMOkasOkIGtsaWtrYWEgbXVpc3RpaW5wYW5vdAoAJAYtPlBhbHZlbGluOiBHRVQgaHR0cHM6Ly9mdWxsc3RhY2stZXhhbXBsZWFwcC5oZXJva3VhcHAuY29tL25vdGVzCgA3CABxClN0YXR1cyAyMDAgT0ssIEhUTUwtdGV4AGgKAIEmCDogAIEoBiBuAIEmB8OkIHAAgQgGbWVsbGUgdGFsbGVubmV0dXQgbm90ZXQ&s=napkin)
+
+###0.4
+![0.4](https://www.websequencediagrams.com/cgi-bin/cdraw?lz=S2F5dHRhamEtPlNlbGFpbjogAAoIIGtpcmpvaXR0YWEgIk1vaSEiIGphIHBhaW5hYSB0YWxsZXRhCgAvBi0-UGFsdmVsaW46IFBPU1QgaHR0cHM6Ly9mdWxsc3RhY2stZXhhbXBsZWFwcC5oZXJva3VhcHAuY29tL25ld19ub3RlCgA7CACBAAozMDIgRk9VTkQgKFB5eXTDpMOkIHMAgSEFdGEgdGVrZW3DpMOkbiBHRVQpAHcTR0UAWy5vdGVzAHMTMjAwIE9LAIFhCQCCKQgAgh4LbsOka2VlIGthaWtraSBub3RldCBqYSBvbWFuIACCMwh0ZWtzdGluIHNpdnVsbGEK&s=napkin)
