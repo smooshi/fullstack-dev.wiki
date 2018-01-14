@@ -1,0 +1,5 @@
+Welcome to the fullstack-dev wiki!
+
+#Viikko 0:
+
+![0.3](https://www.websequencediagrams.com/cgi-bin/cdraw?lz=dGl0bGUgQXV0aGVudGljYXRpb24gU2VxdWVuY2UKCktheXR0YWphLT5TZWxhaW46IEvDpHl0dMOkasOkIGtsaWtrYWEgbXVpc3RpaW5wYW5vdAoAJAYtPlBhbHZlbGluOiBHRVQgaHR0cHM6Ly9mdWxsc3RhY2stZXhhbXBsZWFwcC5oZXJva3VhcHAuY29tL25vdGVzCgA3CABxClN0YXR1cyAyMDAgT0ssIEhUTUwtdGV4AGgKAIEmCDogAIEoBiBuAIEmB8OkIHAAgQgGbWVsbGUgdGFsbGVubmV0dXQgbm90ZXQ&s=napkin)
